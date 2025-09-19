@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
         ),
         body: Column(
           children: [
-            // 📌 First text (with border + background)
+
             Container(
               width: 200.0,
               height: 140.0,
@@ -35,7 +35,7 @@ class MyApp extends StatelessWidget {
               ),
             ),
 
-            // 📌 Second text (centered with width/height)
+
             Expanded(
               child: Center(
                 child: Container(
@@ -56,7 +56,7 @@ class MyApp extends StatelessWidget {
               ),
             ),
 
-            // 📌 Third text (bottom with width/height + border)
+    
             Padding(
               padding: const EdgeInsets.all(8.0),
               child: Container(
